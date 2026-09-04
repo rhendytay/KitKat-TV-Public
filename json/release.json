@@ -1,16 +1,24 @@
 {
-  "versionCode": 102,
-  "versionName": "1.0.2",
-  "changelog": [
-    "Menambahkan fitur EPG (Panduan Program TV)",
-    "Menampilkan judul acara yang sedang tayang di setiap channel",
-    "Menambahkan badge LIVE di channel dan player",
-    "Menambahkan nomor channel kustom (tvg-chno)",
-    "Menambahkan fast forward/rewind dengan double tap (VOD)",
-    "Memperbaiki teks EPG yang tidak bergerak",
-    "Memperbaiki ukuran info panel di player",
-    "Memperbaiki filter pencarian channel",
-    "Perbaikan bug dan optimasi performa"
-  ],
-  "downloadUrl": ""
+    "versionCode": 103,
+    "versionName": "1.0.3",
+    "changelog": [
+        "feat: Auto-update system with GitHub release checking and DownloadManager",
+        "feat: EPG (Electronic Program Guide) system",
+        "feat: User recorder for tracking user info on new versions",
+        "feat: Support custom channel numbers (tvg-chno) for remote control",
+        "feat: Marquee effect for long channel/category names across all UI modes",
+        "feat: Revamped splash screen UI with ProgressBar and professional copy",
+        "feat: Changed applicationId to com.kitkat.tv",
+        "feat: Changed APK output name to KitKat-TV with version",
+        "fix: Prevent force close on invalid/empty DRM licenses with fallback playback",
+        "fix: Add empty state view for simple view when all favorites deleted",
+        "fix: Remove EPG blocking from splash and main activities",
+        "fix: Add logging and toast for download/install debugging",
+        "fix: Auto-generate download URL and improve download debugging",
+        "fix: Add packagingOptions to resolve NDK objcopy issue for release build",
+        "fix: Fix 'App not installed' by synchronizing signatures and removing test-only flag",
+        "fix: Session-based update ignore logic",
+        "fix: Reset version code to 101"
+    ],
+    "downloadUrl": "https://github.com/rhendytay/KitKat-TV-Public/releases/download/1.0.3/KitKat-TV_1.0.3_b103.apk"
 }
