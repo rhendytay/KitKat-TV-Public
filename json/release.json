@@ -1,7 +1,18 @@
 {
-    "versionCode": 103,
-    "versionName": "1.0.3",
+    "versionCode": 104,
+    "versionName": "1.0.4",
     "changelog": [
+        "feat: Zapper mode for faster channel switching",
+        "feat: Visual onboarding and Help screen for users",
+        "feat: Easier proxy settings with visual feedback",
+        "feat: Christmas Santa and reindeer animation with transparent snow and sparkles",
+        "feat: Multi-flavor branding support",
+        "fix: Improved D-pad focus and navigation across views",
+        "fix: Marquee effect for long channel and program names",
+        "fix: Screen mode preference persistence",
+        "fix: DRM license fallback playback",
+        "fix: Empty state view when favorites are cleared",
+        "fix: Improved update download and installation flow",
         "feat: Auto-update system with GitHub release checking and DownloadManager",
         "feat: EPG (Electronic Program Guide) system",
         "feat: User recorder for tracking user info on new versions",
@@ -20,5 +31,5 @@
         "fix: Session-based update ignore logic",
         "fix: Reset version code to 101"
     ],
-    "downloadUrl": "https://github.com/rhendytay/KitKat-TV-Public/releases/download/1.0.3/KitKat-TV_1.0.3_b103.apk"
+    "downloadUrl": "https://github.com/rhendytay/KitKat-TV-Public/releases/download/1.0.4/KitKat-TV_1.0.4_b104.apk"
 }
